@@ -1,12 +1,12 @@
 {
-  "name": "rohith-portfolio",
+  "name": "novacalc",
   "version": "1.0.0",
-  "description": "Interactive 3D Portfolio for Rohith K",
+  "description": "A sleek, keyboard-friendly calculator",
   "scripts": {
     "dev": "python -m http.server 8000",
     "build": "echo 'No build required'"
   },
-  "keywords": ["portfolio", "react", "developer", "threejs"],
-  "author": "Rohith K",
+  "keywords": ["calculator", "vanilla", "frontend"],
+  "author": "",
   "license": "MIT"
 }
